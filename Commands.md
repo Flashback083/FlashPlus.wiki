@@ -8,3 +8,4 @@
 | `/multiplebattle <set/remove>` | flashplus.command.multiplebattle | The trainer will have the multiplebattle enable, with that, when the trainer will battle the player, now other players can battle it at same times like if the trainer isnt in battle. |
 | `/pokecolor <slot> [nickname]` | flashplus.command.pokecolor | Rename the pokemon with color node support. Limited to 11 characters. To use style node, use `&<color>&<format>`. so /pokecolor <slot> &4&lSnivy does a bold dark red name |
 | `/npccooldown <time in minutes> <global/users>` | flashplus.command.npccooldown | Command that allow you to setup an interact cooldown for Pixelmon NPC like : Trader/Chatting/NurseJoy/Relearner/ShopKeeper/Tutor/Statues. Use global for one timer for all players or users for per users cooldown |
+| `/flashplus reload` | flashplus.command.flashplus | Reload the config |
