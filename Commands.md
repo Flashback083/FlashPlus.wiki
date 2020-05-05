@@ -10,3 +10,4 @@
 | `/npccooldown <time in minutes> <global/users>` | flashplus.command.npccooldown | Command that allow you to setup an interact cooldown for Pixelmon NPC like : Trader/Chatting/NurseJoy/Relearner/ShopKeeper/Tutor/Statues. Use global for one timer for all players or users for per users cooldown |
 | `/trainermoney <amount>` | flashplus.command.trainermoney | Set the money you want to give to the player when he win against a trainer with Multiple battle mode enable. |
 | `/flashplus reload` | flashplus.command.flashplus | Reload the config |
+| `/pbattle <player1> <player2>` | flashplus.command.pbattle | Start a battle with the battlerule choice screen |
