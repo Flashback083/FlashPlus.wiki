@@ -11,3 +11,6 @@
 | `/trainermoney <amount>` | flashplus.command.trainermoney | Set the money you want to give to the player when he win against a trainer with Multiple battle mode enable. |
 | `/flashplus reload` | flashplus.command.flashplus | Reload the config |
 | `/pbattle <player1> <player2>` | flashplus.command.pbattle | Start a battle with the battlerule choice screen |
+| `/redchainrecharge <player> <slot>` | flashplus.command.redchainrecharge | Add one charge to one of lake pokemon |
+| `/playerstoragereload <party/pc> <uuid>` | flashplus.command.playerstoragereload | Reload in real time the player pokemon's data, command in BETA. |
+| `/entityuuid` | flashplus.command.entityuuid | Display the uuid of the entity you looking at, with easy way to copy it |
