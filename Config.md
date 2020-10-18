@@ -10,4 +10,11 @@
     # If set true, pokemon which have a fusion, it will keep the untradable spec (like Solgaleo + Necrozma [default: false]
     B:untradeablespec=false
 
+    # Set how many ticks the leg would need to spawn usually [range: 0 ~ 2147483647, default: 600]
+    I:legendaryspawnticks=6000
 
+    # If set true, pokemon will not take any external damage (only pokemon battle damage) [default: false]
+    B:nodamage=false
+
+    # If set true, the leg timer will be save on server restart [default: false]
+    B:savelegspawntime=true
