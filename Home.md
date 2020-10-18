@@ -1,16 +1,1 @@
 Since 1.4, FlashPlus doesn't need FlashApi anymore !
-What FlashPlus can do for you (Pixelmon Addon) ?
-- Delete a whole box from the PC (Command)
-- Swap 2 box from the PC (Command)
-- Reverse the evolution of the pokemon, "devolve it" (Command)
-- Change the pokedex entry of a player (Command)
-- Set a trainer to be battleable again even if player lose when timer is set (Command)
-- Set a trainer to be battleable by multiple player at same times (Command)
-- Change the name of the pokemon to add Color, need FlashSpec ! (Command)
-- Add a cooldown on any NPC (except trainer) per users or global ! (Command)
-- Set a different money for trainer to make it work for Multiple battle feature (Command)
-- Command to force 2 players to battle, with the battlerule choice screen (Command)
-- Change trader to set custom amount of using (Command - TraderLimit page & Config page)
-- Make custom spec for starter (Config)
-- Keep untradeable spec when fusion occur (Config)
-- Add 1 more charge to one of the Trio Lake (Command - SOON)
