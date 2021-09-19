@@ -14,3 +14,6 @@
 | `/redchainrecharge <player> <slot>` | flashplus.command.redchainrecharge | Add one charge to one of lake pokemon |
 | `/playerstoragereload <party/pc> <uuid>` | flashplus.command.playerstoragereload | Reload in real time the player pokemon's data, command in BETA. |
 | `/entityuuid` | flashplus.command.entityuuid | Display the uuid of the entity you looking at, with easy way to copy it |
+| `/editor [player]` | flashplus.command.editor | Open the pixelmon editor without the item, to open player, use this extra perm: `flashplus.editor.others`  |
+| `/laker <slot>` | flashplus.command.laker | Display how many ruby was created by this legendary |
+| `/mewr <slot>` | flashplus.command.mewr | Display how many times Mew was cloned |
