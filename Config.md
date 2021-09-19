@@ -17,4 +17,10 @@
     B:nodamage=false
 
     # If set true, the leg timer will be save on server restart [default: false]
-    B:savelegspawntime=true
+    B:savelegspawntime=false
+
+    # If set true, trainers with the encounter mode 'once' will despawn if player run away [default: false]
+    B:despawntraineronceonflee=false
+
+    # If set true, player will able to gain more money with /trainermoney based on their bonus [default: false]
+    B:enableTrainerMoneyMultiplier=false
